@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Habib Al Wasil – Fullstack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVIGASI -->
+<nav>
+  <span class="nav-brand">Habib Al Wasil</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#training">Pelatihan</a>
+    <a href="#org">Organisasi</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+  <div class="mobile-links">
+    <a href="#about"    onclick="closeMenu()">About</a>
+    <a href="#skills"   onclick="closeMenu()">Skills</a>
+    <a href="#projects" onclick="closeMenu()">Projects</a>
+    <a href="#training" onclick="closeMenu()">Pelatihan</a>
+    <a href="#org"      onclick="closeMenu()">Organisasi</a>
+    <a href="#contact"  onclick="closeMenu()">Contact</a>
+  </div>
+</div>
+
+<!-- ============================================================
+     HERO SECTION
+     EDIT: Nama, tagline, deskripsi, kontak, statistik
+============================================================ -->
+<section class="hero" id="home">
+  <div class="hero-ring" style="width:600px;height:600px;top:-150px;right:-120px"></div>
+  <div class="hero-ring" style="width:380px;height:380px;top:10px;right:30px;border-color:rgba(184,151,42,0.13)"></div>
+  <div class="hero-inner">
+
+    <!-- EDIT: Label kecil di atas nama -->
+    <div class="hero-eye">
+      <div class="hero-eye-line"></div>
+      <span class="hero-eye-txt">Fullstack Developer &middot; Internship Candidate 2025</span>
+    </div>
+
+    <!-- EDIT: Nama besar -->
+    <h1>Habib<br><em>Al Wasil</em></h1>
+
+    <!-- EDIT: Sub-judul -->
+    <p class="hero-role">Universitas Ahmad Dahlan &middot; Sistem Informasi &middot; Yogyakarta</p>
+
+    <!-- EDIT: Deskripsi singkat -->
+    <p class="hero-sub">
+      Mahasiswa Sistem Informasi dengan spesialisasi sebagai Fullstack Developer.
+      Berpengalaman membangun aplikasi web end-to-end dari perancangan antarmuka (frontend)
+      hingga pengelolaan server dan database (backend). Terbiasa bekerja tim maupun individu,
+      problem-solver, dan siap berkontribusi nyata.
+    </p>
+
+    <!-- EDIT: Info kontak baris hero -->
+    <div class="hero-contact-row">
+      <span class="hero-ci">&#128205; Yogyakarta, Indonesia</span>
+      <span class="hero-ci">&#128222; +62-822-8872-1580</span>
+      <span class="hero-ci">&#9993; <a href="mailto:habibalwasil1@gmail.com">habibalwasil1@gmail.com</a></span>
+      <span class="hero-ci">&#127760; <a href="https://kinghabib07.github.io/Portofolio-Science-/" target="_blank">Portfolio Website</a></span>
+    </div>
+
+    <div class="hero-cta">
+      <button class="btn-gold" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">Lihat Proyek Saya</button>
+      <button class="btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hubungi Saya</button>
+    </div>
+
+    <!-- EDIT: Angka statistik -->
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-n">3</div><div class="stat-l">Proyek Selesai</div></div>
+      <div class="stat"><div class="stat-n">2</div><div class="stat-l">Org. Aktif</div></div>
+      <div class="stat"><div class="stat-n">3</div><div class="stat-l">Prestasi</div></div>
+      <div class="stat"><div class="stat-n">UAD</div><div class="stat-l">Sistem Informasi</div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT SECTION
+     EDIT: Data profil kartu kiri, paragraf & quote kanan
+============================================================ -->
+<section id="about">
+  <div class="about-grid">
+    <div class="profile-card">
+      <div class="p-avatar">HAW</div> <!-- EDIT: inisial nama -->
+      <div>
+        <p class="p-name">Habib Al Wasil</p>    <!-- EDIT: nama lengkap -->
+        <p class="p-sub">Fullstack Developer</p> <!-- EDIT: role -->
+      </div>
+      <div class="p-rows">
+        <!-- EDIT: ganti nilai span di kanan -->
+        <div class="p-row"><label>Kampus</label><span>Univ. Ahmad Dahlan</span></div>
+        <div class="p-row"><label>Jurusan</label><span>Sistem Informasi</span></div>
+        <div class="p-row"><label>Lokasi</label><span>Yogyakarta, ID</span></div>
+        <div class="p-row"><label>Email</label><span>habibalwasil1@gmail.com</span></div>
+        <div class="p-row"><label>Phone</label><span>+62-822-8872-1580</span></div>
+        <div class="p-row"><label>Bahasa</label><span>Indonesia (Asli), Inggris (Menengah)</span></div>
+        <div class="p-row"><label>Status</label><span class="open">Open for Internship</span></div>
+      </div>
+    </div>
+    <div class="about-body">
+      <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">About Me</span></div>
+      <h2 class="sec-h">Passionate Builder,<br>Ready to Contribute</h2>
+      <!-- EDIT: paragraf cerita diri -->
+      <p>Halo! Saya Habib Al Wasil, mahasiswa Sistem Informasi Universitas Ahmad Dahlan yang memiliki minat dan spesialisasi sebagai Fullstack Developer. Berpengalaman dalam mengembangkan aplikasi web secara end-to-end, mulai dari perancangan antarmuka (frontend) hingga pengelolaan server dan database (backend).</p>
+      <p>Terampil menggunakan teknologi seperti HTML, CSS, JavaScript, React, Node.js, serta database seperti MySQL dan MongoDB. Memiliki pemahaman dalam integrasi sistem, version control (Git), serta deployment aplikasi. Terbiasa bekerja secara tim maupun individu, memiliki kemampuan problem solving yang baik.</p>
+      <!-- EDIT: quote personal -->
+      <div class="about-quote">
+        <p>"Saya percaya bahwa magang adalah kesempatan terbaik untuk belajar langsung dari praktisi berpengalaman. Saya datang dengan semangat belajar penuh dan siap berkontribusi dari hari pertama."</p>
+      </div>
+      <!-- EDIT: link eksternal -->
+      <div class="about-links">
+        <a class="about-link" href="https://kinghabib07.github.io/Portofolio-Science-/" target="_blank">&#127760; Portfolio</a>
+        <a class="about-link" href="https://github.com/Kinghabib07" target="_blank">&#128025; GitHub</a>
+        <a class="about-link" href="mailto:habibalwasil1@gmail.com">&#9993; Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SKILLS SECTION
+     EDIT: Tambah/hapus tag, ubah width bar (contoh: width:85%)
+============================================================ -->
+<section id="skills" class="sec-alt">
+  <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Keahlian Teknis</span></div>
+  <h2 class="sec-h">Tech Stack & Skills</h2>
+  <p class="sec-p">Teknologi dan tools yang saya kuasai dan gunakan dalam pengerjaan proyek nyata selama perkuliahan.</p>
+  <div class="skills-grid">
+
+    <!-- EDIT: Kartu skill — tambah tag baru: <span class="sk-t">Nama</span> -->
+    <div class="sk-card">
+      <h4>Frontend</h4>
+      <div class="sk-tags">
+        <span class="sk-t">HTML5</span>
+        <span class="sk-t">CSS3</span>
+        <span class="sk-t">JavaScript</span>
+        <span class="sk-t">React</span>
+        <span class="sk-t">Responsive Design</span>
+      </div>
+      <div class="sk-bar"><div class="sk-fill" style="width:85%"></div></div> <!-- EDIT: ubah 85% -->
+    </div>
+
+    <div class="sk-card">
+      <h4>Backend</h4>
+      <div class="sk-tags">
+        <span class="sk-t">Node.js</span>
+        <span class="sk-t">Express.js</span>
+        <span class="sk-t">PHP</span>
+        <span class="sk-t">REST API</span>
+        <span class="sk-t">Authentication</span>
+      </div>
+      <div class="sk-bar"><div class="sk-fill" style="width:78%"></div></div> <!-- EDIT: ubah 78% -->
+    </div>
+
+    <div class="sk-card">
+      <h4>Database</h4>
+      <div class="sk-tags">
+        <span class="sk-t">MySQL</span>
+        <span class="sk-t">MongoDB</span>
+        <span class="sk-t">Firebase</span>
+        <span class="sk-t">Firestore</span>
+      </div>
+      <div class="sk-bar"><div class="sk-fill" style="width:75%"></div></div> <!-- EDIT: ubah 75% -->
+    </div>
+
+    <div class="sk-card">
+      <h4>Tools & Lainnya</h4>
+      <div class="sk-tags">
+        <span class="sk-t">Git</span>
+        <span class="sk-t">GitHub</span>
+        <span class="sk-t">Postman</span>
+        <span class="sk-t">Python</span>
+        <span class="sk-t">Web Scraping</span>
+        <span class="sk-t">Data Processing</span>
+      </div>
+      <div class="sk-bar"><div class="sk-fill" style="width:70%"></div></div> <!-- EDIT: ubah 70% -->
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS SECTION
+     EDIT: Ubah teks, link, tech stack
+     TAMBAH PROYEK: salin satu blok .proj-card lengkap
+============================================================ -->
+<section id="projects">
+  <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Portfolio Proyek</span></div>
+  <h2 class="sec-h">Proyek Unggulan</h2>
+  <p class="sec-p">Tiga proyek nyata yang dikerjakan selama perkuliahan — mencerminkan kemampuan teknis dan kemandirian sebagai developer.</p>
+  <div class="proj-grid">
+
+    <!-- ======= PROYEK 1 ======= -->
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-bg-letter">BV</span>              <!-- EDIT: 2 huruf inisial -->
+        <span class="proj-badge">Fullstack &middot; Individu &middot; 2024</span>
+        <h3>Booking App Penginapan Vila</h3>                 <!-- EDIT: nama proyek -->
+        <p>Project Tekweb</p>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">Mengembangkan aplikasi booking penginapan berbasis web secara end-to-end. Membangun antarmuka pengguna yang responsif serta mengelola backend dan database — termasuk fitur pencarian, reservasi, dan manajemen data pengguna.</p>
+        <div class="proj-stack">
+          <span class="ps-t">HTML</span><span class="ps-t">CSS</span>
+          <span class="ps-t">JavaScript</span><span class="ps-t">Node.js</span>
+          <span class="ps-t">MySQL</span><span class="ps-t">Git & GitHub</span>
+        </div>
+        <div class="proj-feats">
+          <span class="pf-t">Booking System</span>
+          <span class="pf-t">Auth User</span>
+          <span class="pf-t">Manajemen Data</span>
+        </div>
+        <div class="proj-links-row">
+          <a href="https://github.com/Kinghabib07/Booking_Vila.git" target="_blank" class="pl-btn dark">GitHub &rarr;</a>
+          <!-- Hapus komentar di bawah jika ada demo:
+          <a href="https://link-demo.com" target="_blank" class="pl-btn">Live Demo &rarr;</a>
+          -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= PROYEK 2 ======= -->
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-bg-letter">JB</span>
+        <span class="proj-badge">Fullstack &middot; Kelompok &middot; 2024</span>
+        <h3>Website Jual Barang Bekas Anak Kost</h3>
+        <p>Project Tekmob</p>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">Membangun platform web untuk jual beli barang bekas dengan fokus kebutuhan mahasiswa. Mengembangkan fitur autentikasi pengguna, manajemen produk, serta interaksi antara penjual dan pembeli.</p>
+        <div class="proj-stack">
+          <span class="ps-t">HTML</span><span class="ps-t">CSS</span>
+          <span class="ps-t">JavaScript</span><span class="ps-t">Node.js</span>
+          <span class="ps-t">PHP</span><span class="ps-t">MySQL</span>
+        </div>
+        <div class="proj-feats">
+          <span class="pf-t">Login/Register</span>
+          <span class="pf-t">CRUD Produk</span>
+          <span class="pf-t">Transaksi Sederhana</span>
+        </div>
+        <div class="proj-links-row">
+          <a href="https://github.com/rifalsiammaseang/tekmob-project-baru.git" target="_blank" class="pl-btn dark">GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= PROYEK 3 ======= -->
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-bg-letter">SL</span>
+        <span class="proj-badge">Backend Dev &middot; Tim &middot; 2025</span>
+        <h3>Smart Locker System</h3>
+        <p>Project PPMPL</p>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">Bertanggung jawab dalam pengembangan sisi backend untuk sistem Smart Locker berbasis web. Membangun dan mengelola API, database, serta sistem autentikasi dan kontrol akses secara real-time.</p>
+        <div class="proj-stack">
+          <span class="ps-t">Node.js</span><span class="ps-t">PHP</span>
+          <span class="ps-t">MySQL</span><span class="ps-t">Firebase</span>
+          <span class="ps-t">REST API</span>
+        </div>
+        <div class="proj-feats">
+          <span class="pf-t">Auth & Access Control</span>
+          <span class="pf-t">Real-time Monitor</span>
+          <span class="pf-t">API Integration</span>
+        </div>
+        <div class="proj-links-row">
+          <a href="https://github.com/StreamLine-18/Smart-Locker.git" target="_blank" class="pl-btn dark">GitHub &rarr;</a>
+          <a href="https://github.com/StreamLine-18/Smart-Locker/releases/tag/v0.0.1" target="_blank" class="pl-btn">Live App &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= TEMPLATE PROYEK BARU =======
+    Salin blok ini dan hapus tanda komentar untuk tambah proyek:
+
+    <div class="proj-card">
+      <div class="proj-top">
+        <span class="proj-bg-letter">XX</span>
+        <span class="proj-badge">Role &middot; Tim/Individu &middot; Tahun</span>
+        <h3>Nama Proyek</h3>
+        <p>Kategori</p>
+      </div>
+      <div class="proj-body">
+        <p class="proj-desc">Deskripsi proyek...</p>
+        <div class="proj-stack">
+          <span class="ps-t">Tech 1</span>
+        </div>
+        <div class="proj-feats">
+          <span class="pf-t">Fitur 1</span>
+        </div>
+        <div class="proj-links-row">
+          <a href="https://github.com/..." target="_blank" class="pl-btn dark">GitHub &rarr;</a>
+        </div>
+      </div>
+    </div>
+    ======= END TEMPLATE ======= -->
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PELATIHAN SECTION
+     EDIT: tahun, nama, institusi, deskripsi
+     TAMBAH: salin satu blok .train-card
+============================================================ -->
+<section id="training" class="sec-alt">
+  <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Pelatihan & Sertifikasi</span></div>
+  <h2 class="sec-h">Pelatihan Akademik</h2>
+  <p class="sec-p">Pelatihan formal dalam lingkungan akademik yang memperkuat kemampuan teknis dan praktis saya sebagai developer.</p>
+  <div class="train-grid">
+
+    <div class="train-card">
+      <span class="train-year">2023 &middot; Universitas Ahmad Dahlan</span>
+      <h4>Praktikum Teknologi Mobile (Tekmob)</h4>
+      <p class="train-inst">Universitas Ahmad Dahlan</p>
+      <p class="train-desc">Mempelajari dasar pengembangan aplikasi mobile serta integrasinya dengan backend. Memahami konsep API, pengolahan data, dan implementasi antarmuka pengguna sederhana yang responsif.</p>
+    </div>
+
+    <div class="train-card">
+      <span class="train-year">2024 &middot; Universitas Ahmad Dahlan</span>
+      <h4>Praktikum Teknologi Web (Tekweb)</h4>
+      <p class="train-inst">Universitas Ahmad Dahlan</p>
+      <p class="train-desc">Mengembangkan aplikasi web menggunakan HTML, CSS, dan JavaScript serta memahami konsep frontend dan backend — pembuatan tampilan responsif, pengelolaan data, dan integrasi dengan server.</p>
+    </div>
+
+    <div class="train-card">
+      <span class="train-year">2025 &middot; Universitas Ahmad Dahlan</span>
+      <h4>Proyek Pengembangan PPMPL (Smart Locker)</h4>
+      <p class="train-inst">Tim &middot; Universitas Ahmad Dahlan</p>
+      <p class="train-desc">Mengembangkan sistem Smart Locker berbasis web untuk manajemen penyimpanan otomatis — termasuk autentikasi pengguna, integrasi API, pengelolaan database, serta monitoring dan kontrol locker secara real-time.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     ORGANISASI SECTION
+     EDIT: nama org, jabatan, periode, poin kegiatan
+     TAMBAH: salin satu blok .org-item
+============================================================ -->
+<section id="org">
+  <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Keaktifan Organisasi</span></div>
+  <h2 class="sec-h">Pengalaman Organisasi</h2>
+  <p class="sec-p">Aktif berorganisasi di kampus mencerminkan kemampuan kolaborasi, tanggung jawab, dan kepemimpinan yang saya miliki.</p>
+  <div class="org-timeline">
+
+    <div class="org-item">
+      <div>
+        <p class="org-org">TELEVISI UAD</p>                                    <!-- EDIT: nama org -->
+        <p class="org-role">Anggota Teknik Produksi & Tim Creative Design</p>  <!-- EDIT: jabatan -->
+        <p class="org-period">Desember 2024 &ndash; Oktober 2026</p>           <!-- EDIT: periode -->
+      </div>
+      <div class="org-points">
+        <div class="org-pt"><div class="org-dot"></div>Berkontribusi dalam proses produksi konten digital dan program siaran kampus.</div>
+        <div class="org-pt"><div class="org-dot"></div>Bertanggung jawab dalam perancangan desain visual untuk kebutuhan media sosial dan promosi program.</div>
+        <div class="org-pt"><div class="org-dot"></div>Mengembangkan konsep kreatif untuk meningkatkan engagement audiens.</div>
+        <div class="org-pt"><div class="org-dot"></div>Berkolaborasi dalam tim untuk memastikan kualitas visual dan konsistensi branding.</div>
+      </div>
+    </div>
+
+    <div class="org-item">
+      <div>
+        <p class="org-org">KPUM (Komisi Pemilihan Umum Mahasiswa)</p>
+        <p class="org-role">Anggota Logistik</p>
+        <p class="org-period">April 2024 &ndash; Juli 2025</p>
+      </div>
+      <div class="org-points">
+        <div class="org-pt"><div class="org-dot"></div>Mengelola dan mendistribusikan kebutuhan logistik untuk kegiatan pemilihan mahasiswa.</div>
+        <div class="org-pt"><div class="org-dot"></div>Memastikan kelancaran operasional kegiatan sesuai timeline dan prosedur.</div>
+        <div class="org-pt"><div class="org-dot"></div>Berkoordinasi dengan tim untuk menjaga efektivitas dan ketepatan pelaksanaan acara.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PRESTASI SECTION
+     EDIT: nama prestasi, penyelenggara, tahun
+     TAMBAH: salin satu blok .award-row
+============================================================ -->
+<section class="sec-alt">
+  <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Prestasi</span></div>
+  <h2 class="sec-h">Prestasi Non-Akademik</h2>
+  <p class="sec-p">Pencapaian di luar perkuliahan yang mencerminkan semangat kompetisi, disiplin, dan kepribadian aktif.</p>
+  <div class="awards-list">
+
+    <div class="award-row">
+      <div class="award-dot-g"></div>
+      <div style="flex:1">
+        <p class="award-title">Juara 2 Lomba Badminton</p>        <!-- EDIT: nama prestasi -->
+        <p class="award-sub">Non-Akademik &middot; BEM FAST</p>   <!-- EDIT: penyelenggara -->
+      </div>
+      <span class="award-year">2026</span>                         <!-- EDIT: tahun -->
+    </div>
+
+    <div class="award-row">
+      <div class="award-dot-g"></div>
+      <div style="flex:1">
+        <p class="award-title">Pemain Terbaik Lomba Voli</p>
+        <p class="award-sub">Non-Akademik &middot; Panitia Pekan Olahraga Mahasiswa</p>
+      </div>
+      <span class="award-year">2025</span>
+    </div>
+
+    <div class="award-row">
+      <div class="award-dot-g"></div>
+      <div style="flex:1">
+        <p class="award-title">Juara 3 Lomba Pidato Agama</p>
+        <p class="award-sub">Non-Akademik &middot; Panitia Festival Islami Kampus</p>
+      </div>
+      <span class="award-year">2025</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+     EDIT: info kontak kiri, form kanan
+============================================================ -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div>
+      <div class="tag-row"><div class="tag-line"></div><span class="tag-txt">Contact</span></div>
+      <h2 class="sec-h">Mari Berkolaborasi</h2>
+      <p class="sec-p" style="margin-bottom:0">Saya terbuka untuk kesempatan magang dan siap memberikan kontribusi terbaik di lingkungan profesional.</p>
+      <div class="ci-list">
+        <!-- EDIT: ganti info kontak -->
+        <div class="ci-item"><div class="ci-dot-s"></div><div><p class="ci-label">Email</p><p class="ci-val"><a href="mailto:habibalwasil1@gmail.com">habibalwasil1@gmail.com</a></p></div></div>
+        <div class="ci-item"><div class="ci-dot-s"></div><div><p class="ci-label">Phone</p><p class="ci-val">+62-822-8872-1580</p></div></div>
+        <div class="ci-item"><div class="ci-dot-s"></div><div><p class="ci-label">GitHub</p><p class="ci-val"><a href="https://github.com/Kinghabib07" target="_blank">github.com/Kinghabib07</a></p></div></div>
+        <div class="ci-item"><div class="ci-dot-s"></div><div><p class="ci-label">Portfolio</p><p class="ci-val"><a href="https://kinghabib07.github.io/Portofolio-Science-/" target="_blank">kinghabib07.github.io/Portofolio-Science-/</a></p></div></div>
+        <div class="ci-item"><div class="ci-dot-s"></div><div><p class="ci-label">Universitas</p><p class="ci-val">Universitas Ahmad Dahlan, Yogyakarta</p></div></div>
+      </div>
+      <div class="cta-box">
+        <p>Saya adalah kandidat yang <strong>cepat belajar, adaptif, dan siap bekerja keras</strong>. Jika Anda mencari intern yang bisa langsung berkontribusi dari hari pertama &mdash; mari kita diskusi!</p>
+      </div>
+    </div>
+    <div class="form-wrap">
+      <div class="fg"><label>Nama Lengkap</label><input type="text" placeholder="Nama Anda" /></div>
+      <div class="fg"><label>Email</label><input type="email" placeholder="email@perusahaan.com" /></div>
+      <div class="fg"><label>Perusahaan / Instansi</label><input type="text" placeholder="Nama perusahaan" /></div>
+      <div class="fg"><label>Pesan</label><textarea placeholder="Halo Habib, kami tertarik untuk..."></textarea></div>
+      <button class="btn-gold" onclick="alert('Terima kasih! Silakan hubungi saya di habibalwasil1@gmail.com')">Kirim Pesan</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2025 <span>Habib Al Wasil</span> &middot; Universitas Ahmad Dahlan &middot; Sistem Informasi</p>
+  <div class="f-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">&#8593;</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
